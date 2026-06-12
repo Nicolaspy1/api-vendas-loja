@@ -1,0 +1,20 @@
+# Ambientes Virtuais (Essencial bloquear!)
+.venv/
+venv/
+ENV/
+env/
+
+# Arquivos temporários e cache do Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivos de banco de dados locais ou variáveis de ambiente se houver
+.env
+*.db
+*.sqlite3
